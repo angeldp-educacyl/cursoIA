@@ -59,7 +59,7 @@ El proyecto es una aplicación web estática ligera sin dependencias de compilac
 
 ## Autoría y declaración de uso de IA
 
-* **Autoría:** Ángel Tomás Domínguez Pequeño (Valladolid, noviembre de 2026).
+* **Autoría:** Ángel T. Domínguez Pequeño (Valladolid, noviembre de 2026).
 * **Uso responsable de IA:** El diseño pedagógico, la ingeniería de *prompts* y las pruebas de seguridad han sido desarrollados y validados por el autor con asistencia analítica y de estructuración de Google Gemini, Claude, ChatGPT y Microsoft Copilot. Las presentaciones de apoyo del curso se han maquetado con Gemini Notebook.
 
 ## Licencia
