@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36618059/README.md)
 # Cuaderno de prompts: IA práctica para docentes de Secundaria y FP
 
 [![Licencia: CC BY-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
@@ -7,7 +6,7 @@ Repositorio del curso de formación del profesorado **«IA práctica para docent
 
 Contiene una web estática autocontenida con la colección completa de *prompts* listos para copiar, flujos de trabajo, agentes, cuadernos de NotebookLM, guías de referencia y las presentaciones de apoyo en PDF de las cuatro sesiones presenciales.
 
-**Acceso a la web del cuaderno:** https://angeldominguez-glitch.github.io/cursoIA/
+👉 **Acceso a la web del cuaderno:** https://angeldp-educacyl.github.io/cursoIA/
 
 ---
 
@@ -59,8 +58,8 @@ El proyecto es una aplicación web estática ligera sin dependencias de compilac
 
 ## Autoría y declaración de uso de IA
 
-* **Autoría:** Ángel T. Domínguez Pequeño (Valladolid, noviembre de 2026).
-* **Uso responsable de IA:** El diseño pedagógico, la ingeniería de *prompts* y las pruebas de seguridad han sido desarrollados y validados por el autor con asistencia analítica y de estructuración de Google Gemini, Claude, ChatGPT y Microsoft Copilot. Las presentaciones de apoyo del curso se han maquetado con Gemini Notebook.
+* **Autoría:** Ángel Tomás Domínguez Pequeño (Valladolid, noviembre de 2026).
+* **Uso responsable de IA:** El diseño pedagógico, la ingeniería de *prompts* y las pruebas de seguridad han sido desarrollados y validados por el autor con asistencia analítica y de estructuración de Google Gemini, Claude, ChatGPT y Microsoft Copilot. Las presentaciones de apoyo del curso se han maquetado con NotebookLM.
 
 ## Licencia
 
